@@ -1,2 +1,2 @@
 def can_enter(age):
-    return age > 18
+    return age >= 18
